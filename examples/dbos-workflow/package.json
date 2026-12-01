@@ -9,7 +9,7 @@
   "dependencies": {
     "@dbos-inc/dbos-sdk": "5.2.11",
     "corrobo": "file:../..",
-    "pg": "^8.13.1"
+    "pg": "^8.23.1"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
